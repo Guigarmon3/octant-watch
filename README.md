@@ -8,6 +8,10 @@ web no vende el producto: explica cómo está hecha la propia escena, capa por c
 Producto inventado: **OCTANT 01**, Calibre 8. No existe y no se vende. Todo el texto
 visible está en español.
 
+**Demo:** <https://guigarmon3.online/octant/>
+
+![OCTANT 01 — portada](docs/preview.png)
+
 ## Stack
 
 - Vite 8 + React 19
