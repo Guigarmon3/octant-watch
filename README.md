@@ -1,5 +1,7 @@
 # OCTANT 01 — Estudio de caso 3D interactivo
 
+> 🤖 **100 % IA:** proyecto desarrollado íntegramente con inteligencia artificial.
+
 Estudio de caso construido como demo del método **The Interactive 3D Website Guide**
 (@designedby.russ): un reloj renderizado en three.js en tiempo real, con canvas
 transparente, texto HTML por encima y una secuencia de cámara dirigida por scroll. La
